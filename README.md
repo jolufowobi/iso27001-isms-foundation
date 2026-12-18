@@ -1,6 +1,6 @@
 # 🛡️ ISO/IEC 27001:2022 ISMS Foundation | Health-Tech Organization
 
-> **Governance foundation for an Information Security Management System (ISMS)** for a health-tech organization providing AI diagnostics and remote patient monitoring to **300+ healthcare facilities**.
+> **Governance foundation for an Information Security Management System (ISMS)** for a health-tech organization providing AI diagnostics and remote patient monitoring to **healthcare providers**.
 
 ---
 
